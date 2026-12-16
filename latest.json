@@ -1,16 +1,16 @@
 {
-  "desktop_version": "1.8.31",
+  "desktop_version": "1.8.33",
   "installer_revision": "r18",
   "android_version": "1.68",
   "android_version_code": 51,
-  "release": "https://github.com/song123-jian/work-downloads/releases/tag/desktop-1.8.31",
+  "release": "https://github.com/song123-jian/work-downloads/releases/tag/desktop-1.8.33",
   "artifacts": [
     {
-      "name": "Work-Desktop-1.8.31.exe",
-      "version": "1.8.31",
-      "bytes": 197029887,
-      "sha256": "e3dff1267e50ae6a79c970901c1f4e75c0d158fdf1f36113279bf5db608fb15b",
-      "download": "https://github.com/song123-jian/work-downloads/releases/download/desktop-1.8.31/Work-Desktop-1.8.31.exe"
+      "name": "Work-Desktop-1.8.33.exe",
+      "version": "1.8.33",
+      "bytes": 197048788,
+      "sha256": "4d0c949420309e28aa1aa61043781c25c53292fc1ff27b3aeec63ccd0272b9dc",
+      "download": "https://github.com/song123-jian/work-downloads/releases/download/desktop-1.8.33/Work-Desktop-1.8.33.exe"
     },
     {
       "name": "Work-Desktop-1.8.31-Setup.exe",
